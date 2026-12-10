@@ -4237,15 +4237,15 @@
   --indent-ink: color-mix(in srgb, var(--muted) 34%, transparent);
   background-image:
     linear-gradient(to right, transparent calc(2ch - .5px), var(--indent-ink) calc(2ch - .5px) calc(2ch + .5px), transparent calc(2ch + .5px)),
-    linear-gradient(to right, transparent 2px, var(--indent-ink) 2px calc(100% - 2px), transparent calc(100% - 2px));
-  background-position: left center;
+    linear-gradient(to right, transparent 0.55ch, var(--indent-ink) 0.55ch calc(100% - 0.55ch), transparent calc(100% - 0.55ch));
+  background-position: left calc(50% + 0.1em);
   background-size: 4ch 5px, 4ch 1px;
   background-repeat: repeat-x;
 }
 .cm-editor .cm-indent-partial {
   background-image: linear-gradient(var(--indent-ink), var(--indent-ink));
-  background-position: center;
-  background-size: calc(100% - 4px) 1px;
+  background-position: center calc(50% + 0.1em);
+  background-size: max(2px, calc(100% - 0.7ch)) 1px;
   background-repeat: no-repeat;
 }
 .cm-editor.cm-focused .cm-activeLine .cm-indent-guides,
